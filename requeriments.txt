@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+ollama
+sounddevice
+scipy
+pyttsx3
+faster-whisper
